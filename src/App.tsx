@@ -144,7 +144,7 @@ export default function App() {
   const [sitemapOpen, setSitemapOpen] = useState<boolean>(false);
   const [isAdminDashboardLoading, setIsAdminDashboardLoading] = useState<boolean>(false);
   const [isAdminAuthenticated, setIsAdminAuthenticated] = useState<boolean>(() => isAuthenticatedAdmin());
-  const [showInitialLoader, setShowInitialLoader] = useState<boolean>(() => !sessionStorage.getItem('netronomic_loaded_once'));
+  const [showInitialLoader, setShowInitialLoader] = useState<boolean>(false);
 
   // Handle per-route SEO meta tags, canonical links, OG & Twitter cards
   useEffect(() => {

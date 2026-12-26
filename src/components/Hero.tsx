@@ -249,27 +249,7 @@ export const Hero: React.FC<HeroProps> = ({ onGetStarted, onExploreServices, sit
                   </div>
                 </motion.div>
 
-                {/* Quick Interactive Service Chips */}
-                <div className="space-y-2">
-                  <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">Top Request Categories</div>
-                  <div className="grid grid-cols-2 gap-2">
-                    {[
-                      'Website Design & Development',
-                      'Logo & Poster Design',
-                      'Blog Writing',
-                      'Technical & On-Page SEO'
-                    ].map((chip) => (
-                      <motion.div
-                        key={chip}
-                        whileHover={{ scale: 1.03, x: 2 }}
-                        className="flex items-center gap-2 p-2.5 rounded-xl bg-sky-50/70 border border-sky-100/80 text-slate-800 text-xs font-semibold cursor-default hover:bg-sky-100/70 hover:border-sky-200 transition-colors"
-                      >
-                        <span className="w-2 h-2 rounded-full bg-sky-500 shadow-xs shrink-0" />
-                        <span>{chip}</span>
-                      </motion.div>
-                    ))}
-                  </div>
-                </div>
+
 
                 {/* Bottom WhatsApp bar */}
                 <a
