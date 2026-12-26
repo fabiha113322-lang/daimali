@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script>
+      (function() {
+        const originalFetch = window.fetch;
+        try {
+          Object.defineProperty(window, 'fetch', {
+            get: function() { return originalFetch; },
+            set: function(val) {
+              // Ignore attempts to overwrite window.fetch
+              console.warn("Ignored attempt to overwrite window.fetch");
+            },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {
+          console.error("Could not patch window.fetch", e);
+        }
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#FF5722" />
+    <meta name="color-scheme" content="light" />
+    <meta name="google-site-verification" content="9gPZPSwVUz7Jjjye5NZnulP-ay_H19A3-r3r0r3hEYQ" />
+    <title>Netronomic Web | SEO, Web Development &amp; Digital Agency</title>
+    <meta name="description" content="Netronomic Web helps small businesses grow with custom website design &amp; development, logo &amp; poster design, blog writing, and technical &amp; on-page SEO." />
+    <meta name="keywords" content="Netronomic Web, website design and development, logo and poster design, blog writing, technical SEO, on-page SEO, Islamabad web agency" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://netronomic.com/" />
+    
+    <!-- Resource Hints & LCP Preload for Instant Google Core Web Vitals -->
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=75" fetchpriority="high" />
+    
+    <!-- Open Graph (OG) Tags for WhatsApp, Facebook, LinkedIn previews -->
+    <meta property="og:site_name" content="Netronomic Web" />
+    <meta property="og:title" content="Netronomic Web | SEO, Web Development &amp; Digital Agency" />
+    <meta property="og:description" content="Netronomic Web helps small businesses grow with custom website design &amp; development, logo &amp; poster design, blog writing, and technical &amp; on-page SEO." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://netronomic.com/" />
+    <meta property="og:image" content="https://netronomic.com/og-image.jpg" />
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Netronomic Web | SEO, Web Development &amp; Digital Agency" />
+    <meta name="twitter:description" content="Netronomic Web helps small businesses grow with custom website design &amp; development, logo &amp; poster design, blog writing, and technical &amp; on-page SEO." />
+    <meta name="twitter:image" content="https://netronomic.com/og-image.jpg" />
+    
+    <!-- Favicon / Brand Styling -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <!-- Google AdSense Verification Code -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1646740033423564" crossorigin="anonymous"></script>
+    
+    <!-- Google tag (gtag.js) - Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NETRONOMIC01"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-NETRONOMIC01');
+    </script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1182390899982440');
+      fbq('track', 'PageView');
+    </script>
+
+    <!-- Technical SEO JSON-LD Structured Data Schema Graph -->
+    <script type="application/ld+json" id="netronomic-schema-org">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://netronomic.com/#organization",
+          "name": "Netronomic Web",
+          "legalName": "Netronomic Web",
+          "url": "https://netronomic.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://netronomic.com/#logo",
+            "url": "https://netronomic.com/favicon.svg",
+            "contentUrl": "https://netronomic.com/favicon.svg",
+            "caption": "Netronomic Web Logo"
+          },
+          "image": "https://netronomic.com/og-image.jpg",
+          "telephone": "+92 302 0487103",
+          "email": "mail@netronomic.com",
+          "priceRange": "$$",
+          "currenciesAccepted": "USD, PKR, EUR, GBP",
+          "paymentAccepted": "Cash, Credit Card, Bank Transfer, PayPal",
+          "areaServed": "Worldwide",
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+              "opens": "09:00",
+              "closes": "19:00"
+            }
+          ],
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 33.7294,
+            "longitude": 73.0931
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Sector F-5",
+            "addressLocality": "Islamabad",
+            "addressRegion": "Islamabad Capital Territory",
+            "postalCode": "44000",
+            "addressCountry": "PK"
+          },
+          "sameAs": [
+            "https://www.facebook.com/share/1DLnu9iaHK/",
+            "https://www.linkedin.com/in/ali-hassan-a5011240a",
+            "https://instagram.com/netronomic"
+          ],
+          "description": "Built for growing small businesses—Netronomic Web provides Website Design & Development, Logo & Poster Design, Blog Writing, and Technical and On-Page SEO to improve search visibility.",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Netronomic Web Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Website Design & Development"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Logo & Poster Design"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Blog Writing"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "SEO (On-Page Meta & Schema Setup, Technical Speed Optimization, Google Business Profile Setup)"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://netronomic.com/#website",
+          "url": "https://netronomic.com/",
+          "name": "Netronomic Web",
+          "publisher": { "@id": "https://netronomic.com/#organization" },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://netronomic.com/blog?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://netronomic.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do we get started with a project?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Simply click \"Get Started\" or message us on WhatsApp with your project details. We schedule a brief discovery chat, provide a custom proposal, and initiate design and development upon agreement."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is included in the Website Design & Development package?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our website packages include mobile-first responsive design, clean code, Technical Speed Optimization, contact forms, On-Page Meta & Schema Setup, and complete source files hosted on your domain."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What does your SEO setup include?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every SEO engagement focuses on technical and on-page SEO to improve search visibility, including On-Page Meta & Schema Setup, Technical Speed Optimization, and Google Business Profile Setup."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What files do I receive with Logo & Poster Design and Blog Writing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Logo & Poster Design includes scalable vector source files (SVG, EPS, PDF, PNG) and print-ready layouts. Blog Writing delivers researched, structured articles ready to publish with meta titles and descriptions."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How fast can you deliver a project?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most standard website builds and branding engagements launch within 5 to 7 days, while multi-page sites take 2 to 3 weeks depending on scope."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if I need changes after delivery?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We offer unlimited revisions during the review stage until you are 100% satisfied. Post-delivery, all packages come with free support."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <!-- Instant Critical Shell Styles: Prevents unstyled text flash (FOUC) and ensures instant dark branding -->
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        background-color: #020617;
+        color: #f8fafc;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      #root {
+        min-height: 100vh;
+      }
+      .preloader-shell {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #020617;
+        z-index: 9999;
+      }
+      .preloader-spinner {
+        width: 40px;
+        height: 40px;
+        border: 3px solid rgba(255, 87, 34, 0.15);
+        border-top-color: #FF5722;
+        border-radius: 50%;
+        animation: spinPreloader 0.7s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+      @keyframes spinPreloader {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1182390899982440&ev=PageView&noscript=1" alt="" /></noscript>
+    <div id="root">
+      <div class="preloader-shell">
+        <div class="preloader-spinner"></div>
+      </div>
+    </div>
+    <noscript>
+      <p>Please enable JavaScript to view Netronomic Web.</p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

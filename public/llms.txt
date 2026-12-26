@@ -1,0 +1,25 @@
+# Netronomic Web
+
+> Netronomic Web is a digital agency built for growing small businesses, providing Website Design & Development, Logo & Poster Design, Blog Writing, and SEO (On-Page Meta & Schema Setup, Technical Speed Optimization, and Google Business Profile Setup).
+
+## Overview
+
+Netronomic Web helps small businesses build fast, mobile-first websites, cohesive visual branding, SEO-structured blog content, and technical and on-page SEO foundations to improve search visibility.
+
+## Primary Pages & Services
+
+- [Home](https://netronomic.com/): Built for growing small businesses—Website Design & Development, Logo & Poster Design, Blog Writing, and SEO.
+- [About](https://netronomic.com/about): Learn about Netronomic Web, our workflow, and our small-business engineering and SEO focus.
+- [Services](https://netronomic.com/services): Website Design & Development, Logo & Poster Design, Blog Writing, and Technical & On-Page SEO.
+- [Portfolio](https://netronomic.com/portfolio): Selected web design, branding, and SEO case studies.
+- [Blog](https://netronomic.com/blog): Practical guides on technical SEO, Core Web Vitals, small-business web design, and blog writing.
+- [Pricing](https://netronomic.com/pricing): Transparent project packages and monthly retainers.
+- [Contact](https://netronomic.com/contact): Direct project inquiries, free quotes, and WhatsApp consultations.
+
+## Contact & Verification
+
+- Website: https://netronomic.com
+- Contact Email: mail@netronomic.com
+- WhatsApp / Phone: +92 302 0487103
+- Headquarters: Sector F-5, Islamabad, 44000, Pakistan
+- Lead Developer: Daim Ali

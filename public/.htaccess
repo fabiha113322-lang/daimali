@@ -1,0 +1,18 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Do not rewrite existing files or directories
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Prevent rewrite recursion loop on LiteSpeed/Apache
+  RewriteCond %{ENV:REDIRECT_STATUS} ^$
+  RewriteRule ^ index.html [L]
+</IfModule>
+
+# MIME type for JavaScript modules
+<IfModule mod_mime.c>
+  AddType application/javascript .js .mjs
+</IfModule>

@@ -1,0 +1,12 @@
+{
+  "name": "Netronomic Web",
+  "description": "Netronomic Web provides Website Design & Development, Logo & Poster Design, Blog Writing, and Technical and On-Page SEO for growing small businesses.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
